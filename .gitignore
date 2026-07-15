@@ -1,0 +1,12 @@
+# 登录令牌,绝不进 git
+secrets/*
+!secrets/.gitkeep
+
+# 运行产物
+out/
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
